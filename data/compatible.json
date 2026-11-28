@@ -136,6 +136,10 @@
     },
     {
       "url": "https://modrinth.com/mod/upgrade-aquatic"
+    },
+    {
+      "url": "https://modrinth.com/mod/nsxdd",
+      "supports": true
     }
   ]
 }
